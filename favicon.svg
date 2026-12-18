@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    rect { fill: #18181b; }
+    text { fill: #fafaf9; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #ececec; }
+      text { fill: #111111; }
+    }
+  </style>
+  <rect width="32" height="32" rx="6" />
+  <text
+    x="50%"
+    y="53%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="14"
+    font-weight="600"
+    letter-spacing="-0.5"
+  >SB</text>
+</svg>

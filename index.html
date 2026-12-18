@@ -1,22 +1,360 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shourya Bhosale</title>
-
-    <!-- Tailwind Play CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        darkMode: 'class',
-        theme: { extend: {} }
-      }
-    </script>
-
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Shourya Bhosale — Software Engineer in Pune, India. Full-stack development, data pipelines, cloud infrastructure, and AI tooling."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Shourya Bhosale — Software Engineer</title>
   </head>
-  <body class="bg-gray-900 text-gray-100">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <div class="page">
+      <a href="#main-content" class="skip-link visually-hidden">
+        Skip to main content
+      </a>
+
+      <header class="site-header">
+        <nav aria-label="Primary">
+          <ul class="nav-list" role="list">
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main id="main-content" tabindex="-1">
+        <section class="intro">
+          <div class="intro-header">
+            <picture class="avatar-frame">
+              <source srcset="./shourya-bhosale.webp" type="image/webp" />
+              <img
+                src="./shourya-bhosale.jpg"
+                alt="Shourya Bhosale"
+                width="64"
+                height="64"
+                fetchpriority="high"
+                class="avatar"
+              />
+            </picture>
+            <div>
+              <h1>Shourya Bhosale</h1>
+              <p class="intro-meta">Software Engineer · Pune, India</p>
+            </div>
+          </div>
+
+          <p class="intro-bio">
+            Software Engineer in Pune, India. I build full-stack web
+            applications, data pipelines, and AI tooling — currently at
+            Accionlabs (client: Avalara).
+          </p>
+
+          <ul class="inline-links" role="list">
+            <li>
+              <a href="mailto:shouryabhosale123@gmail.com">shouryabhosale123@gmail.com</a>
+            </li>
+            <li>
+              <a href="https://github.com/shouryabhosale2201" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/shouryasb/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+          </ul>
+        </section>
+
+        <section id="experience" class="section">
+          <h2>Experience</h2>
+          <div class="entries">
+            <article class="entry">
+              <div class="entry-header">
+                <div>
+                  <h3>Software Engineer</h3>
+                  <p class="entry-sub">Accionlabs (Client: Avalara)</p>
+                </div>
+                <p class="entry-dates">Jul 2025 – Present</p>
+              </div>
+              <p class="entry-context">
+                AvaScraper — partner-intelligence platform for Avalara sales ·
+                Node.js, React, GitLab CI/CD, AWS S3
+              </p>
+              <ul class="bullet-list">
+                <li>
+                  Cut Shopify scraper runtime 70–74% (142 s → 37–43 s) and peak
+                  memory 93% (5.8 GB → 0.4 GB) by replacing headless Chromium
+                  with HTTP requests and cheerio parsing, matching prior output.
+                </li>
+                <li>
+                  Designed entity resolution using union-find over website
+                  domains and normalized names, merging 13,761 listings from 7
+                  directories into 13,008 companies and surfacing 296 firms
+                  across 2+ ecosystems, ranked by an explainable 0–100 lead
+                  score.
+                </li>
+                <li>
+                  Hardened the Node.js pipeline with change tracking, a guard
+                  blocking runs under 50% of previous data, retries with
+                  exponential backoff, and per-run health telemetry that fails
+                  the GitLab CI job.
+                </li>
+                <li>
+                  Restored 2 broken data sources: moved Salesforce to
+                  AppExchange's public API (4,932 partners) and fixed NetSuite
+                  region fields that had silently returned empty.
+                </li>
+                <li>
+                  Built an MCP server with 5 read-only tools so Claude can
+                  answer natural-language questions over partner data, plus a
+                  weekly Slack digest of new leads.
+                </li>
+              </ul>
+            </article>
+
+            <article class="entry">
+              <div class="entry-header">
+                <div>
+                  <h3>Enterprise Application Engineer Intern</h3>
+                  <p class="entry-sub">Avalara</p>
+                </div>
+                <p class="entry-dates">Jan 2025 – Jun 2025</p>
+              </div>
+              <ul class="bullet-list">
+                <li>
+                  Built AvaScraper from scratch: a Node.js platform scraping
+                  ~10,000 partners from 8 directories (Playwright + REST APIs)
+                  in parallel worker threads, giving Avalara sales one
+                  searchable source of leads.
+                </li>
+                <li>
+                  Developed a React, Vite, and Tailwind dashboard with
+                  per-directory filters, Excel export, and LLM-generated partner
+                  summaries through an internal AI API.
+                </li>
+                <li>
+                  Automated scheduled data refreshes with a GitLab CI/CD
+                  pipeline publishing the data and site to AWS S3.
+                </li>
+                <li>
+                  Co-developed a Chrome extension during the Avalara Global
+                  Hackathon, integrating an AI-driven agenda generator that
+                  reduced meeting scheduling time by 50%.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="projects" class="section">
+          <h2>Projects</h2>
+          <div class="entries">
+            <article class="entry">
+              <div class="entry-header">
+                <div>
+                  <h3>Autonomous GitHub Issue Triage Agent</h3>
+                  <p class="entry-stack">
+                    Python · Claude API · MCP · Langfuse · ChromaDB
+                  </p>
+                </div>
+              </div>
+              <ul class="bullet-list">
+                <li>
+                  Built an LLM agent from scratch using a custom ReAct loop and
+                  function calling to triage GitHub issues and propose code
+                  fixes, automating a 4-step manual workflow and cutting average
+                  triage time from 20 minutes to under 3 minutes per issue.
+                </li>
+                <li>
+                  Developed 2 MCP servers exposing web search, SQL, sandboxed
+                  code execution, and file tools, with scratchpad and
+                  vector-store memory plus human-in-the-loop approval for write
+                  actions.
+                </li>
+                <li>
+                  Instrumented every step with Langfuse tracing and built a
+                  50-task eval suite, raising task success from 58% to 84% while
+                  reducing cost per task by 35% and average steps from 11 to 7.
+                </li>
+              </ul>
+            </article>
+
+            <article class="entry">
+              <div class="entry-header">
+                <div>
+                  <h3>
+                    Job Tailor Bot<span class="entry-subtitle">
+                      — Automated ATS Discovery &amp; AI Resume Pipeline</span
+                    >
+                  </h3>
+                  <p class="entry-stack">
+                    Python · Gemini API · Pydantic · GitHub Actions ·
+                    python-docx · LibreOffice
+                  </p>
+                </div>
+                <a
+                  href="https://github.com/shouryabhosale2201/job-search-automation"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="entry-link"
+                >
+                  GitHub<span class="visually-hidden"> — Job Tailor Bot</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <ul class="bullet-list">
+                <li>
+                  Built a daily GitHub Actions pipeline concurrently ingesting
+                  4,800+ live postings across 29 Greenhouse, Lever, and Ashby
+                  ATS JSON APIs with hybrid semantic (Gemini embeddings +
+                  TF-IDF) and keyword ranking plus persistent deduplication.
+                </li>
+                <li>
+                  Engineered isolated 1-by-1 LLM resume tailoring with Pydantic
+                  structured outputs and a deterministic zero-fabrication audit
+                  gate that catches unverified tools or metrics and auto-retries
+                  with violation feedback.
+                </li>
+                <li>
+                  Built a deterministic A4 DOCX renderer and headless
+                  LibreOffice PDF verifier that auto-tightens layout spacing to
+                  enforce verified 1-page ATS-safe output and publishes daily
+                  Markdown digests.
+                </li>
+              </ul>
+            </article>
+
+            <article class="entry">
+              <div class="entry-header">
+                <div>
+                  <h3>
+                    Mealify<span class="entry-subtitle">
+                      — GenAI Meal Planning Platform</span
+                    >
+                  </h3>
+                  <p class="entry-stack">
+                    Express.js · React.js · MongoDB · Gemini API · Tailwind CSS
+                  </p>
+                </div>
+              </div>
+              <ul class="bullet-list">
+                <li>
+                  Architected Express.js REST APIs integrating the Google Gemini
+                  API with secure environment-based key management to generate
+                  personalized meal plans.
+                </li>
+                <li>
+                  Implemented user authentication middleware with Express.js and
+                  MongoDB for reliable session management and data persistence.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="skills" class="section">
+          <h2>Skills</h2>
+          <dl class="skills-list">
+            <div class="skill-row">
+              <dt>AI &amp; GenAI</dt>
+              <dd>
+                AI Agents, MCP, Claude / ClaudeCode, Claude API, Gemini API,
+                Langfuse, ChromaDB, Function Calling, ReAct, Structured Outputs
+                (Pydantic), LLM Evaluation
+              </dd>
+            </div>
+            <div class="skill-row">
+              <dt>Languages</dt>
+              <dd>Python, C++, Java, JavaScript, SQL</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Backend &amp; Databases</dt>
+              <dd>
+                Node.js, Express.js, REST APIs, Microservices, PostgreSQL,
+                MongoDB, Playwright, Cheerio
+              </dd>
+            </div>
+            <div class="skill-row">
+              <dt>DevOps &amp; Cloud</dt>
+              <dd>
+                AWS (Lambda, S3), Docker, Kubernetes, GitLab CI/CD, GitHub
+                Actions, n8n
+              </dd>
+            </div>
+            <div class="skill-row">
+              <dt>Frontend</dt>
+              <dd>React.js, Vite, Tailwind CSS</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section id="education" class="section">
+          <h2>Education</h2>
+          <ul class="compact-list" role="list">
+            <li class="compact-item">
+              <div class="entry-header">
+                <h3>Indian Institute of Technology, Bombay</h3>
+                <p class="entry-dates">Sep 2025 – Sep 2026</p>
+              </div>
+              <p class="compact-sub">
+                e-Postgraduate Diploma, Computer Science and Artificial
+                Intelligence
+              </p>
+            </li>
+            <li class="compact-item">
+              <div class="entry-header">
+                <h3>Vishwakarma Institute of Technology, Pune</h3>
+                <p class="entry-dates">Dec 2021 – May 2025</p>
+              </div>
+              <p class="compact-sub">
+                Bachelor of Technology, Computer Engineering · GPA: 9.12
+              </p>
+            </li>
+          </ul>
+        </section>
+
+        <section id="recognition" class="section">
+          <h2>Publications &amp; Leadership</h2>
+          <ul class="compact-list" role="list">
+            <li class="compact-item">
+              <p>
+                <strong>Research Publications:</strong> Published research
+                papers in IEEE Xplore on text extraction from images using deep
+                learning (CNN &amp; LSTM) and text summarization in local
+                language using transformers.
+              </p>
+            </li>
+            <li class="compact-item">
+              <p>
+                <strong>Leadership:</strong> Multimedia Head at Google Developer
+                Student Clubs, VIT Pune, leading a team of 10 members.
+              </p>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer id="contact" class="site-footer">
+        <h2>Contact</h2>
+        <ul class="inline-links" role="list">
+          <li>
+            <a href="mailto:shouryabhosale123@gmail.com">shouryabhosale123@gmail.com</a>
+          </li>
+          <li>
+            <a href="tel:+917028872456">+91-7028872456</a>
+          </li>
+          <li>
+            <a href="https://github.com/shouryabhosale2201" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/shouryasb/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </li>
+        </ul>
+      </footer>
+    </div>
   </body>
 </html>
